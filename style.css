@@ -2448,4 +2448,12 @@ h2 {
     .love-intro {
         font-size: 9px;
     }
+}/* KEEP CONTINUE BUTTON REACHABLE ON PHONES */
+.memories-next {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    white-space: nowrap;
 }
