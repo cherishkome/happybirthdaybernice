@@ -1,0 +1,2451 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&family=Playfair+Display:wght@700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* FIRST AND SECOND PAGE */
+
+.welcome {
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* BACKGROUND PHOTO */
+
+.welcome::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--bg);
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+    transform: scale(1.03);
+}
+
+/* DARK OVERLAY */
+
+.welcome::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.88),
+        rgba(0,0,0,0.35)
+    );
+    z-index: -1;
+}
+
+.edition {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #cccccc;
+    margin-bottom: 45px;
+}
+
+h1 {
+    font-size: clamp(45px, 12vw, 85px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 0.95;
+}
+
+h2 {
+    font-size: 23px;
+    color: #ed303d;
+    margin-top: 18px;
+    letter-spacing: 2px;
+}
+
+.date {
+    margin-top: 20px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #eeeeee;
+    line-height: 1.8;
+}
+
+/* NAVIGATION ARROW */
+
+.next {
+    align-self: flex-end;
+    margin-top: 65px;
+    width: 55px;
+    height: 55px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    transition: 0.4s ease;
+}
+
+.next:hover {
+    background: #ed303d;
+    border-color: #ed303d;
+    transform: translateX(8px);
+}
+
+/* ANIMATED AGE */
+
+.age {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(150px, 40vw, 230px);
+    font-weight: 900;
+    line-height: 0.9;
+    color: white;
+    letter-spacing: -12px;
+    text-shadow: 0 0 35px rgba(255,255,255,0.15);
+    animation: birthdayReveal 1.8s ease-out;
+}
+
+@keyframes birthdayReveal {
+    0% {
+        opacity: 0;
+        transform: scale(0.2) translateY(50px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}.wrapped {
+    min-height: 100vh;
+    padding: 45px 25px;
+    background: radial-gradient(circle at top right, #3b1116, #111 50%);
+    color: white;
+}
+
+.wrapped-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #aaa;
+}
+
+.wrapped h1 {
+    font-size: clamp(55px, 13vw, 85px);
+    font-weight: 900;
+    line-height: 0.9;
+    margin-top: 65px;
+    letter-spacing: -4px;
+}
+
+.wrapped h1::first-line {
+    color: white;
+}
+
+.wrapped-intro {
+    color: #e43b48;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.video-frame {
+    margin-top: 40px;
+    padding: 8px;
+    border: 1px solid #8c3038;
+    background: #222;
+    border-radius: 15px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.5);
+}
+
+.video-frame video {
+    display: block;
+    width: 100%;
+    border-radius: 9px;
+}
+
+.video-caption {
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #bbb;
+    margin-top: 25px;
+}/* BERNICE WRAPPED STATISTICS */
+
+.stats-page {
+    min-height: 100vh;
+    padding: 35px 22px;
+    background: #111;
+    color: white;
+}
+
+.stats-label {
+    color: #efa3b4;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 45px;
+}
+
+.stats-page h1 {
+    font-size: clamp(40px, 11vw, 65px);
+    line-height: 0.95;
+    margin-bottom: 40px;
+    letter-spacing: -3px;
+}
+
+.stat-card {
+    padding: 25px 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    animation: statReveal 0.8s ease both;
+}
+
+.stat-card h2 {
+    font-size: clamp(48px, 13vw, 75px);
+    font-weight: 900;
+    line-height: 1;
+    margin: 0 0 12px;
+    letter-spacing: -3px;
+}
+
+.stat-card h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.pink {
+    background: #e7a0ad;
+    color: #171717;
+}
+
+.cream {
+    background: #e9e5dc;
+    color: #171717;
+}
+
+.blue {
+    background: #b5c9d9;
+    color: #171717;
+}
+
+@keyframes statReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}/* FAVOURITE FOOD PAGE */
+
+.favourite-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3e9e5;
+    color: #171313;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.food-reveal {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 55px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.food-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    animation: foodFade 1s ease both;
+}
+
+.food-reveal h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 8vw, 85px);
+    line-height: 0.95;
+    margin: 25px 0;
+    animation: foodFade 1.2s ease both;
+}
+
+.food-reveal h1 span {
+    display: block;
+    color: #b82e43;
+    font-style: italic;
+}
+
+.food-picture {
+    width: min(390px, 85vw);
+    height: 230px;
+    overflow: hidden;
+    transform: rotate(-2deg);
+    border: 8px solid white;
+    box-shadow: 0 15px 35px #00000020;
+    animation: foodReveal 1.2s ease both;
+}
+
+.food-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.food-answer {
+    margin-top: 30px;
+    animation: foodFade 1.8s ease both;
+}
+
+.food-answer p {
+    font-size: 10px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.food-answer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 9vw, 75px);
+    margin: 5px 0;
+    color: #b82e43;
+}
+
+.food-footer {
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+@keyframes foodFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes foodReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.8) rotate(-7deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(-2deg);
+    }
+}.food-next {
+    margin-top: 30px;
+    padding: 14px 35px;
+    background: #171313;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+
+.food-next:hover {
+    background: #b82e43;
+    transform: scale(1.06);
+}
+
+.food-next span {
+    margin-left: 12px;
+    color: #f4a9bd;
+}/* FAVOURITE COLOURS */
+
+.colour-display {
+    display: flex;
+    width: min(390px, 85vw);
+    height: 210px;
+    border: 8px solid white;
+    box-shadow: 0 15px 35px #00000020;
+    animation: foodReveal 1.2s ease both;
+}
+
+.colour-block {
+    width: 50%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.black-block {
+    background: #111111;
+    color: white;
+}
+
+.white-block {
+    background: #ffffff;
+    color: #111111;
+}/* FAVOURITE SNACKS */
+
+.snacks-grid {
+    width: min(650px, 90vw);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 15px 0;
+}
+
+.snack-card {
+    background: white;
+    padding: 10px;
+    box-shadow: 0 8px 20px #00000012;
+    transform: rotate(-1deg);
+    animation: foodFade 1.2s ease both;
+}
+
+.snack-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.snack-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.snack-card h2 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 12px 0 5px;
+}
+
+.chocolate-card {
+    grid-column: span 2;
+}
+
+.chocolate-card img {
+    height: 150px;
+}
+
+@media (max-width: 450px) {
+    .snack-card img {
+        height: 105px;
+    }
+}.favourites-ending {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.favourites-ending p {
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.favourites-ending h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 6vw, 42px);
+    margin: 12px 0 20px;
+}/* NEXT PART TRANSITION */
+
+.next-part-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #111;
+    color: white;
+}
+
+.next-part-content {
+    min-height: 100vh;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+
+.next-part-content p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    animation: foodFade 1s ease both;
+}
+
+.next-part-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 10vw, 90px);
+    line-height: 1;
+    margin: 25px 0 35px;
+    animation: foodFade 1.3s ease both;
+}
+
+.next-part-content h1 span {
+    display: block;
+    color: #f4a9bd;
+    font-style: italic;
+}
+
+.next-part-button {
+    padding: 16px 35px;
+    background: #f4a9bd;
+    color: #171313;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+
+/* FULL SCREEN SCROLLING MEMORIES */
+
+.memories-page {
+    margin: 0;
+    overflow: hidden;
+    background: #000;
+}
+
+.memories-screen {
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.memories-track {
+    animation: fullMemoryScroll 20s ease-in-out forwards;
+}
+
+.memory-slide {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.memory-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.memory-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.55),
+        transparent 60%
+    );
+}
+
+.memory-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 12%;
+    left: 8%;
+    right: 8%;
+    color: white;
+}
+
+.memory-caption p {
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.memory-caption h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 8vw, 70px);
+    max-width: 600px;
+}
+
+@keyframes fullMemoryScroll {
+    0%, 18% {
+        transform: translateY(0);
+    }
+
+    25%, 43% {
+        transform: translateY(-100vh);
+    }
+
+    50%, 68% {
+        transform: translateY(-200vh);
+    }
+
+    75%, 100% {
+        transform: translateY(-300vh);
+    }
+}.memories-page {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    overflow: hidden;
+}
+
+.memories-screen {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    position: relative;
+}
+
+.memories-track {
+    animation: memoriesUp 24s ease-in-out forwards;
+}
+
+.memory-slide {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    position: relative;
+    background-image: var(--bg);
+    background-size: cover;
+    background-position: center;
+}
+
+.memory-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.5),
+        transparent 65%
+    );
+}
+
+.memory-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 12%;
+    left: 8%;
+    right: 8%;
+    color: white;
+}
+
+.memory-caption p {
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.memory-caption h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 8vw, 75px);
+    line-height: 1.05;
+}
+
+@keyframes memoriesUp {
+    0%, 20% {
+        transform: translateY(0);
+    }
+
+    25%, 45% {
+        transform: translateY(-100dvh);
+    }
+
+    50%, 70% {
+        transform: translateY(-200dvh);
+    }
+
+    75%, 100% {
+        transform: translateY(-300dvh);
+    }
+}
+
+.memories-next {
+    position: absolute;
+    z-index: 5;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px 35px;
+    background: #f4a9bd;
+    color: #171313;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    border-radius: 50px;
+    opacity: 0;
+    animation: showMemoriesButton 1s ease 24s forwards;
+}
+
+@keyframes showMemoriesButton {
+    to {
+        opacity: 1;
+    }
+}.memories-page {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    overflow: hidden;
+}
+
+.memories-screen {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.memories-track {
+    width: 100%;
+    animation: memoriesUp 24s ease-in-out forwards;
+}
+
+.memory-slide {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+
+    background-image: var(--bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.memory-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 12%;
+    left: 8%;
+    right: 8%;
+    color: white;
+}
+
+.memory-caption p {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.memory-caption h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 8vw, 75px);
+    line-height: 1.1;
+}
+
+@keyframes memoriesUp {
+    0%, 20% {
+        transform: translateY(0);
+    }
+    25%, 45% {
+        transform: translateY(-100vh);
+    }
+    50%, 70% {
+        transform: translateY(-200vh);
+    }
+    75%, 100% {
+        transform: translateY(-300vh);
+    }
+}.memories-page {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    overflow: hidden;
+}
+
+.memories-screen {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.memories-track {
+    width: 100%;
+    animation: memoriesUp 24s ease-in-out forwards;
+}
+
+.memory-slide {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.memory-slide:first-child {
+    background-image: url("images/bernice12.jpeg");
+}
+
+.memory-slide:nth-child(2) {
+    background-image: url("images/bernice04.jpeg");
+}
+
+.memory-slide:nth-child(3) {
+    background-image: url("images/ilovebernice04.jpeg");
+}
+
+.memory-slide:nth-child(4) {
+    background-image: url("images/bernice111.jpeg");
+}
+
+.memory-caption {
+    position: absolute;
+    z-index: 5;
+    bottom: 12%;
+    left: 8%;
+    color: white;
+}
+
+.memory-caption p {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.memory-caption h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 8vw, 75px);
+}
+
+@keyframes memoriesUp {
+    0%, 20% {
+        transform: translateY(0);
+    }
+    25%, 45% {
+        transform: translateY(-100vh);
+    }
+    50%, 70% {
+        transform: translateY(-200vh);
+    }
+    75%, 100% {
+        transform: translateY(-300vh);
+    }
+}.letter-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #f4e8e5;
+    padding: 40px 20px;
+}
+
+.letter-container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.letter-paper {
+    background: #fffaf5;
+    border: 1px solid #d8b9ae;
+    padding: 45px;
+    color: #302321;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.letter-greeting {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.letter-signature {
+    text-align: right;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-top: 35px;
+}.letter-next {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    background: #302321;
+    color: #fffaf5;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.letter-next:hover {
+    background: #b77d8c;
+    transform: translateY(-3px);}.music-intro {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    text-align: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.65);
+    padding: 30px 20px;
+}
+
+.music-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.music-intro p {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.music-intro audio {
+    width: 100%;
+    max-width: 280px;
+}.music-intro {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    color: white;
+}
+
+.music-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.music-card {
+    background: rgba(35, 25, 30, 0.92);
+    border: 1px solid rgba(244, 169, 189, 0.4);
+    border-radius: 22px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+}
+
+.music-icon {
+    width: 58px;
+    height: 58px;
+    background: #d99aaf;
+    color: #24191e;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.music-info {
+    text-align: left;
+    flex: 1;
+}
+
+.music-info span {
+    color: #e8aebe;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.music-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 5px 0;
+}
+
+.music-info p {
+    font-size: 12px;
+    color: #c9b8bf;
+    margin: 0;
+}
+
+.music-waves {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    height: 30px;
+}
+
+.music-waves i {
+    display: block;
+    width: 3px;
+    height: 12px;
+    background: #e8aebe;
+    border-radius: 5px;
+}
+
+.music-waves i:nth-child(2),
+.music-waves i:nth-child(4) {
+    height: 23px;
+}
+
+.music-card audio {
+    width: 100%;
+    height: 38px;
+    margin-top: 10px;
+    accent-color: #d99aaf;
+}
+
+.music-footer {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    color: #f1d4de;
+}/* =================================
+   APPRECIATION AND SECOND MEMORIES
+================================= */
+
+.appreciation-page {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    overflow: hidden;
+}
+
+.appreciation-screen {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+}
+
+
+/* MUSIC PLAYER */
+
+.appreciation-music {
+    position: absolute;
+    z-index: 10;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 88%;
+    max-width: 400px;
+    text-align: center;
+    color: white;
+}
+
+.music-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.appreciation-music-card {
+    background: rgba(35, 25, 30, 0.94);
+    border: 1px solid rgba(244, 169, 189, 0.4);
+    border-radius: 20px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.4);
+}
+
+.music-icon {
+    width: 48px;
+    height: 48px;
+    background: #d99aaf;
+    color: #24191e;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.music-info {
+    flex: 1;
+    text-align: left;
+}
+
+.music-info span {
+    color: #e8aebe;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.music-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin: 4px 0;
+}
+
+.music-info p {
+    font-size: 11px;
+    margin: 0;
+    color: #c9b8bf;
+}
+
+.appreciation-music-card audio {
+    width: 100%;
+    height: 35px;
+}
+
+.music-footer {
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+    color: #f1d4de;
+}
+
+
+/* VERTICAL PICTURES */
+
+.appreciation-photo-track {
+    width: 100%;
+    animation: appreciationPhotosUp 60s linear forwards;
+}
+
+.appreciation-photo {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+.appreciation-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+@keyframes appreciationPhotosUp {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-300vh);
+    }
+}
+
+
+/* APPRECIATION PAPER */
+
+.appreciation-content {
+    position: absolute;
+    z-index: 5;
+    top: 25%;
+    bottom: 85px;
+    left: 6%;
+    right: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+
+.appreciation-paper {
+    width: 100%;
+    max-width: 520px;
+    max-height: 100%;
+    overflow-y: auto;
+    padding: 22px 19px;
+    background: rgba(25, 20, 23, 0.91);
+    border: 1px solid rgba(244, 169, 189, 0.35);
+    border-radius: 18px;
+    color: #fffaf7;
+    text-align: center;
+    line-height: 1.65;
+    pointer-events: auto;
+}
+
+.appreciation-title {
+    color: #f4a9bd;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.appreciation-text {
+    font-size: 12px;
+    margin: 16px 0;
+    opacity: 0;
+    transform: translateY(12px);
+    animation: appreciationReveal 1.2s ease forwards;
+}
+
+.appreciation-text strong {
+    color: #f4a9bd;
+    letter-spacing: 1px;
+}
+
+@keyframes appreciationReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* PARAGRAPH TIMING */
+
+.text-one {
+    animation-delay: 7s;
+}
+
+.text-two {
+    animation-delay: 13s;
+}
+
+.text-three {
+    animation-delay: 19s;
+}
+
+.text-four {
+    animation-delay: 25s;
+}
+
+.text-five {
+    animation-delay: 31s;
+}
+
+.text-six {
+    animation-delay: 37s;
+}
+
+.text-seven {
+    animation-delay: 43s;
+}
+
+.text-eight {
+    animation-delay: 49s;
+}
+
+.appreciation-signoff {
+    opacity: 0;
+    animation: appreciationReveal 1.2s ease forwards;
+    animation-delay: 55s;
+    margin-top: 25px;
+}
+
+.appreciation-signoff p {
+    font-size: 12px;
+}
+
+.appreciation-signoff h2 {
+    font-family: 'Playfair Display', serif;
+    color: #f4a9bd;
+    font-size: 21px;
+    margin-top: 8px;
+}
+
+
+/* NEXT BUTTON */
+
+.appreciation-next {
+    position: absolute;
+    z-index: 12;
+    bottom: 23px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 14px 32px;
+    background: #f4a9bd;
+    color: #24191e;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    border-radius: 30px;
+    opacity: 0;
+    animation: appreciationButton 1s ease forwards;
+    animation-delay: 60s;
+}
+
+@keyframes appreciationButton {
+    to {
+        opacity: 1;
+    }
+}/* FINAL BIRTHDAY SCREEN */
+
+.birthday-finale {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    background: #100d0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+
+    opacity: 0;
+    pointer-events: none;
+
+    /* 55s sign-off delay + 1.2s reveal + 10s pause */
+    animation: birthdayFinalReveal 2.5s ease forwards;
+    animation-delay: 66.2s;
+}
+
+.birthday-finale-content {
+    max-width: 600px;
+}
+
+.birthday-finale-content > p {
+    color: #e8aebe;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.birthday-finale h1 {
+    color: #fffaf7;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 10vw, 75px);
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+.birthday-finale h1 span {
+    display: block;
+    color: #f4a9bd;
+}
+
+.final-heart {
+    color: #f4a9bd;
+    font-size: 35px;
+    margin-top: 25px;
+}
+
+@keyframes birthdayFinalReveal {
+    to {
+        opacity: 1;
+    }
+}/* =================================
+   APPRECIATION PAGE
+================================= */
+
+.appreciation-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #171316;
+    color: #fffaf7;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* =================================
+   MUSIC PLAYER
+================================= */
+
+.appreciation-music {
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    width: calc(100% - 40px);
+    max-width: 380px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    background: rgba(30, 23, 27, 0.88);
+    backdrop-filter: blur(12px);
+    text-align: center;
+}
+
+.appreciation-music > p {
+    color: #e9aebe;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.appreciation-music h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.appreciation-music span {
+    color: #c8b7bd;
+    font-size: 12px;
+}
+
+/* =================================
+   VERTICAL PHOTO SCROLL
+================================= */
+
+.appreciation-photo-track {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    animation: appreciationPhotosUp 60s linear forwards;
+}
+
+.appreciation-photo {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.appreciation-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(15, 10, 13, 0.15),
+        rgba(15, 10, 13, 0.55)
+    );
+}
+
+@keyframes appreciationPhotosUp {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-300vh);
+    }
+}
+
+/* =================================
+   APPRECIATION TEXT
+================================= */
+
+.appreciation-content {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 18px;
+}
+
+.appreciation-note {
+    width: 100%;
+    max-width: 650px;
+    max-height: 75vh;
+    overflow-y: auto;
+    padding: 30px 23px;
+    background: rgba(24, 17, 21, 0.86);
+    border: 1px solid rgba(244, 169, 189, 0.35);
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+}
+
+.appreciation-note h2 {
+    color: #f4a9bd;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.appreciation-note p {
+    color: #fff4f4;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.appreciation-note strong {
+    color: #f4a9bd;
+}
+
+.appreciation-signoff {
+    text-align: center;
+    color: #f4a9bd;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+/* =================================
+   FINAL BIRTHDAY SCREEN
+================================= */
+
+.birthday-finale {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: #100d0f;
+    opacity: 0;
+    pointer-events: none;
+    animation: birthdayFinalReveal 2.5s ease forwards;
+    animation-delay: 66.2s;
+}
+
+.birthday-finale-content {
+    max-width: 600px;
+}
+
+.birthday-finale-content > p {
+    color: #e8aebe;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.birthday-finale h1 {
+    color: #fffaf7;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 10vw, 75px);
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+.birthday-finale h1 span {
+    display: block;
+    color: #f4a9bd;
+}
+
+.final-heart {
+    color: #f4a9bd;
+    font-size: 35px;
+    margin-top: 25px;
+}
+
+@keyframes birthdayFinalReveal {
+    to {
+        opacity: 1;
+    }
+}
+
+/* =================================
+   MOBILE ADJUSTMENTS
+================================= */
+
+@media (max-width: 600px) {
+    .appreciation-music {
+        top: 18px;
+        padding: 16px;
+    }
+
+    .appreciation-note {
+        padding: 25px 18px;
+        max-height: 78vh;
+    }
+
+    .appreciation-note h2 {
+        font-size: 22px;
+    }
+
+    .appreciation-note p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+}/* =========================================
+   SECOND MEMORIES PAGE
+========================================= */
+
+.second-memories-page {
+    margin: 0;
+    padding: 0;
+    background: #171316;
+    color: #fffaf7;
+    font-family: 'DM Sans', sans-serif;
+    overflow: hidden;
+}
+
+.second-memories-screen {
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    position: relative;
+    overflow: hidden;
+    background: #171316;
+}
+
+/* =========================================
+   MUSIC PLAYER
+========================================= */
+
+.second-music {
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    width: calc(100% - 40px);
+    max-width: 390px;
+    text-align: center;
+}
+
+.second-music > p {
+    color: #f0b6c5;
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.second-music-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-wrap: wrap;
+    padding: 17px;
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 16px;
+    background: rgba(30, 22, 27, 0.88);
+    backdrop-filter: blur(15px);
+    text-align: left;
+}
+
+.second-music-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background: #e9adbd;
+    color: #21171c;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.second-music-info {
+    flex: 1;
+    min-width: 120px;
+}
+
+.second-music-info span {
+    color: #e9adbd;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.second-music-info h2 {
+    color: #fffaf7;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin: 4px 0;
+}
+
+.second-music-info p {
+    color: #c9b9bf;
+    font-size: 11px;
+    margin: 0;
+}
+
+.second-music audio {
+    width: 100%;
+    height: 35px;
+    margin-top: 8px;
+}
+
+/* =========================================
+   VERTICAL MEMORY PICTURES
+========================================= */
+
+.second-memory-track {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    animation: secondPicturesScroll 60s linear forwards;
+}
+
+.second-memory-slide {
+    height: 100vh;
+    height: 100svh;
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.second-memory-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.second-memory-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(15, 10, 13, 0.18),
+        rgba(15, 10, 13, 0.45)
+    );
+}
+
+@keyframes secondPicturesScroll {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-300vh);
+    }
+}
+
+/* =========================================
+   APPRECIATION OVERLAY
+========================================= */
+
+.appreciation-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+    background: rgba(20, 14, 18, 0.58);
+    backdrop-filter: blur(3px);
+}
+
+.appreciation-heading {
+    color: #f2b4c4;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 28px;
+    opacity: 0;
+    animation: creditAppear 1s ease forwards;
+    animation-delay: 2s;
+}
+
+.appreciation-list {
+    width: 100%;
+    max-width: 580px;
+    max-height: 72vh;
+    overflow-y: auto;
+    text-align: center;
+    padding: 5px 12px 20px;
+    scrollbar-width: none;
+}
+
+.appreciation-list::-webkit-scrollbar {
+    display: none;
+}
+
+.credit {
+    color: #fff5f5;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 auto 23px;
+    opacity: 0;
+    transform: translateY(18px);
+    animation: creditAppear 1s ease forwards;
+}
+
+.credit strong {
+    display: inline-block;
+    color: #f2b4c4;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.credit-one {
+    animation-delay: 4s;
+}
+
+.credit-two {
+    animation-delay: 9s;
+}
+
+.credit-three {
+    animation-delay: 14s;
+}
+
+.credit-four {
+    animation-delay: 19s;
+}
+
+.credit-five {
+    animation-delay: 24s;
+}
+
+.credit-six {
+    animation-delay: 29s;
+}
+
+.credit-seven {
+    animation-delay: 34s;
+}
+
+.credit-eight {
+    animation-delay: 39s;
+}
+
+.credit-nine {
+    animation-delay: 44s;
+    color: #f2b4c4;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+@keyframes creditAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   FINAL BIRTHDAY SCREEN
+========================================= */
+
+.birthday-finale {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: #171316;
+    opacity: 0;
+    pointer-events: none;
+    animation: birthdayFinalReveal 2.5s ease forwards;
+    animation-delay: 58s;
+}
+
+.birthday-finale-content {
+    width: 100%;
+    max-width: 600px;
+}
+
+.birthday-finale-content > p {
+    color: #e9adbd;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.birthday-finale h1 {
+    color: #fffaf7;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 10vw, 75px);
+    line-height: 1.25;
+    letter-spacing: 1px;
+}
+
+.birthday-finale h1 span {
+    display: block;
+    color: #f0a9bd;
+}
+
+.final-heart {
+    color: #f0a9bd;
+    font-size: 36px;
+    margin-top: 25px;
+}
+
+@keyframes birthdayFinalReveal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   PHONE ADJUSTMENTS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .second-music {
+        top: 18px;
+        width: calc(100% - 30px);
+    }
+
+    .second-music-card {
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .second-music-info h2 {
+        font-size: 15px;
+    }
+
+    .appreciation-overlay {
+        padding: 20px 15px;
+    }
+
+    .appreciation-heading {
+        font-size: 9px;
+        margin-bottom: 20px;
+    }
+
+    .appreciation-list {
+        max-height: 68vh;
+    }
+
+    .credit {
+        font-size: 12px;
+        margin-bottom: 19px;
+    }
+
+    .credit strong {
+        font-size: 18px;
+    }
+
+    .credit-nine {
+        font-size: 15px;
+    }
+
+    .birthday-finale h1 {
+        font-size: clamp(36px, 11vw, 58px);
+    }
+}/* =========================================
+   APPRECIATION OVERLAY — FIXED
+========================================= */
+
+.appreciation-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    padding: 190px 20px 35px;
+
+    background: rgba(20, 14, 18, 0.76);
+    backdrop-filter: blur(5px);
+    overflow-y: auto;
+}
+
+.appreciation-heading {
+    color: #f2b4c4;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 35px;
+
+    opacity: 0;
+    animation: creditAppear 1s ease forwards;
+    animation-delay: 2s;
+}
+
+.appreciation-list {
+    width: 100%;
+    max-width: 580px;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    text-align: center;
+    padding: 0 12px 30px;
+}
+
+.credit {
+    display: block;
+    width: 100%;
+    color: #fff5f5;
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0 auto 32px;
+    padding: 5px 0 10px;
+
+    opacity: 0;
+    transform: translateY(18px);
+    animation: creditAppear 1s ease forwards;
+}
+
+.credit strong {
+    display: block;
+    color: #f2b4c4;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.credit-one {
+    animation-delay: 4s;
+}
+
+.credit-two {
+    animation-delay: 9s;
+}
+
+.credit-three {
+    animation-delay: 14s;
+}
+
+.credit-four {
+    animation-delay: 19s;
+}
+
+.credit-five {
+    animation-delay: 24s;
+}
+
+.credit-six {
+    animation-delay: 29s;
+}
+
+.credit-seven {
+    animation-delay: 34s;
+}
+
+.credit-eight {
+    animation-delay: 39s;
+}
+
+.credit-nine {
+    animation-delay: 44s;
+    color: #f2b4c4;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+@keyframes creditAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PHONE ADJUSTMENTS */
+
+@media (max-width: 600px) {
+    .appreciation-overlay {
+        padding: 175px 17px 30px;
+    }
+
+    .appreciation-heading {
+        font-size: 9px;
+        margin-bottom: 28px;
+    }
+
+    .credit {
+        font-size: 13px;
+        line-height: 1.9;
+        margin-bottom: 28px;
+    }
+
+    .credit strong {
+        font-size: 20px;
+    }
+}/* =========================================
+   APPRECIATION — ROLLING CREDITS
+========================================= */
+
+.appreciation-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 245px 20px 20px;
+    background: rgba(20, 14, 18, 0.58);
+    backdrop-filter: blur(4px);
+    overflow: hidden;
+}
+
+.appreciation-heading {
+    flex-shrink: 0;
+    color: #f2b4c4;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 30px;
+    opacity: 0;
+    animation: creditAppear 1s ease forwards;
+    animation-delay: 1s;
+}
+
+.appreciation-list {
+    width: 100%;
+    max-width: 580px;
+    text-align: center;
+    overflow: visible;
+    flex-shrink: 0;
+    animation: creditsRoll 70s linear forwards;
+}
+
+.credit {
+    display: block;
+    width: 100%;
+    color: #fff5f5;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0 auto 38px;
+    padding: 5px 10px;
+
+    opacity: 0;
+    transform: translateY(18px);
+    animation: creditAppear 1.2s ease forwards;
+}
+
+.credit strong {
+    display: block;
+    color: #f2b4c4;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    letter-spacing: 3px;
+    margin-bottom: 9px;
+}
+
+/* EACH CREDIT APPEARS IN ORDER */
+
+.credit-one { animation-delay: 2s; }
+.credit-two { animation-delay: 9s; }
+.credit-three { animation-delay: 16s; }
+.credit-four { animation-delay: 23s; }
+.credit-five { animation-delay: 30s; }
+.credit-six { animation-delay: 37s; }
+.credit-seven { animation-delay: 44s; }
+.credit-eight { animation-delay: 51s; }
+
+.credit-nine {
+    animation-delay: 58s;
+    color: #f2b4c4;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin-bottom: 60px;
+}
+
+@keyframes creditAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CREDITS MOVE UPWARDS */
+
+@keyframes creditsRoll {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-65%);
+    }
+}
+
+/* =========================================
+   FINAL BIRTHDAY SCREEN
+========================================= */
+
+.birthday-finale {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: #171316;
+    opacity: 0;
+    pointer-events: none;
+    animation: birthdayFinalReveal 2.5s ease forwards;
+    animation-delay: 80s;
+}
+
+@keyframes birthdayFinalReveal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   PHONE SCREEN
+========================================= */
+
+@media (max-width: 600px) {
+    .appreciation-overlay {
+        padding: 230px 15px 20px;
+    }
+
+    .appreciation-heading {
+        font-size: 9px;
+        margin-bottom: 25px;
+    }
+
+    .credit {
+        font-size: 13px;
+        margin-bottom: 30px;
+        line-height: 1.9;
+    }
+
+    .credit strong {
+        font-size: 19px;
+    }
+
+    .credit-nine {
+        font-size: 15px;
+    }
+}/* LOVE IN 100 LANGUAGES */
+
+.love-intro {
+    color: #e9adbd;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+    opacity: 0;
+    animation: loveIntro 1s ease forwards;
+    animation-delay: 82.5s;
+}
+
+.love-language-window {
+    width: 100%;
+    max-width: 380px;
+    height: 25vh;
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 15%,
+        black 85%,
+        transparent
+    );
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 15%,
+        black 85%,
+        transparent
+    );
+}
+
+.love-language-track {
+    text-align: center;
+    animation: loveLanguageScroll 180s linear 82.5s forwards;
+}
+
+.love-language-track p {
+    color: #fff5f5;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    margin: 0;
+    padding: 9px 0;
+    letter-spacing: 0.5px;
+}
+
+@keyframes loveIntro {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes loveLanguageScroll {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(-100%);
+    }
+}
+
+@media (max-width: 600px) {
+    .love-intro {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .love-language-window {
+        height: 25vh;
+    }
+
+    .love-language-track p {
+        font-size: 13px;
+        padding: 8px 0;
+    }
+}/* =====================================
+   I LOVE YOU — SCATTERED LANGUAGES
+===================================== */
+
+.birthday-finale {
+    overflow: hidden;
+}
+
+.birthday-finale-content {
+    width: 100%;
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.love-intro {
+    color: #e9adbd;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+    opacity: 0;
+    animation: loveIntro 1.5s ease forwards;
+    animation-delay: 82.5s;
+}
+
+.love-language-window {
+    position: relative;
+    width: 100%;
+    height: 48vh;
+    overflow: hidden;
+    margin: 0 auto;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 12%,
+        black 88%,
+        transparent
+    );
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 12%,
+        black 88%,
+        transparent
+    );
+}
+
+.love-language-track {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    animation: loveLanguageScroll 300s linear 82.5s forwards;
+}
+
+.love-language-track p {
+    display: block;
+    width: fit-content;
+    max-width: 85%;
+    color: #fff5f5;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 8px 13px;
+    margin: 8px 0;
+    border: 1px solid rgba(242, 180, 196, 0.25);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+/* SCATTER THE WORDS */
+
+.love-language-track p:nth-child(4n + 1) {
+    align-self: flex-start;
+    margin-left: 3%;
+    transform: rotate(-4deg);
+}
+
+.love-language-track p:nth-child(4n + 2) {
+    align-self: flex-end;
+    margin-right: 3%;
+    transform: rotate(3deg);
+}
+
+.love-language-track p:nth-child(4n + 3) {
+    align-self: center;
+    transform: rotate(-2deg);
+}
+
+.love-language-track p:nth-child(4n) {
+    align-self: flex-start;
+    margin-left: 35%;
+    transform: rotate(4deg);
+}
+
+@keyframes loveIntro {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes loveLanguageScroll {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-100%);
+    }
+}
+
+/* PHONE */
+
+@media (max-width: 600px) {
+    .love-language-window {
+        height: 48vh;
+    }
+
+    .love-language-track p {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+    .love-language-track p:nth-child(4n) {
+        margin-left: 25%;
+    }
+
+    .love-intro {
+        font-size: 9px;
+    }
+}
